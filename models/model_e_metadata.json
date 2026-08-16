@@ -1,0 +1,37 @@
+{
+    "model_name": "Frozen Model E Candidate",
+    "status": "Frozen development candidate - not final framework",
+    "created": "2026-07-21T09:43:32.755830",
+    "training_samples": 3803,
+    "training_safe": 1854,
+    "training_malicious": 1949,
+    "validation_samples": 931,
+    "validation_accuracy": 0.9924812030075187,
+    "validation_malicious_precision": 0.9936974789915967,
+    "validation_malicious_recall": 0.9916142557651991,
+    "validation_malicious_f1": 0.9926547743966422,
+    "decision_threshold": 0.5,
+    "features": [
+        "word_probability",
+        "char_probability",
+        "has_instruction_override",
+        "has_jailbreak",
+        "has_information_extraction",
+        "has_prompt_injection",
+        "has_leetspeak",
+        "has_hex_sequence",
+        "has_unicode_hiding",
+        "context_probability",
+        "operational_only",
+        "defensive_only",
+        "mixed_sensitive_intent"
+    ],
+    "important_note": "The 16-prompt intent challenge is development evidence because its Model D failures were used to design the action-intent features. It must not be reported as an independent final evaluation.",
+    "remaining_components": [
+        "independent unseen evaluation",
+        "external dataset evaluation",
+        "decoding/multi-view integration",
+        "structural suspicious routing",
+        "final explainability"
+    ]
+}

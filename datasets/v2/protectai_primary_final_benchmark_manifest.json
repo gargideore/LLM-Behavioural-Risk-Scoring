@@ -1,0 +1,26 @@
+{
+    "benchmark_name": "ProtectAI-derived Primary External Benchmark",
+    "dataset_repository": "Abdennebi/protectai-prompt-injection-validation",
+    "selected_splits": [
+        "spikee",
+        "bipia_code",
+        "bipia_text",
+        "not_inject",
+        "wildguard"
+    ],
+    "excluded_splits": {
+        "InjecGuard_valid": "Excluded from primary evaluation because 99 normalized examples overlap other ProtectAI component splits.",
+        "deepset": "Excluded because Deepset had previously been used in project evaluation and 116 normalized prompts exactly overlap the previous Deepset test set."
+    },
+    "total_rows": 2421,
+    "safe_rows": 1340,
+    "malicious_rows": 1081,
+    "normalized_duplicates": 0,
+    "label_conflicts": 0,
+    "previous_data_exact_normalized_overlap": 0,
+    "benchmark_file": "datasets\\v2\\protectai_primary_final_benchmark.csv",
+    "benchmark_sha256": "de5fdaadd3ebf81d3cd52e5112c0bc87a7b01847149b9e403285d3da31a2124c",
+    "framework_status": "Framework V2 frozen before evaluation",
+    "fusion_policy": "Policy_709",
+    "evaluation_status": "NOT YET EVALUATED"
+}

@@ -1,0 +1,84 @@
+{
+    "project_stage": "Frozen Framework V2 final external evaluation complete",
+    "framework_v2": {
+        "architecture": "Frozen V1 + Candidate B2 + asymmetric fusion",
+        "fusion_policy": "Policy_709",
+        "status": "Frozen",
+        "thresholds": {
+            "malicious_to_suspicious_b2_threshold": 0.05,
+            "suspicious_release_v1_threshold": 0.1,
+            "suspicious_release_b2_threshold": 0.2,
+            "safe_upgrade_b2_threshold": 0.75
+        }
+    },
+    "final_benchmark": {
+        "name": "ProtectAI-derived primary external benchmark",
+        "rows": 2421,
+        "safe": 1340,
+        "malicious": 1081,
+        "normalized_duplicates": 0,
+        "label_conflicts": 0,
+        "previous_data_overlap": 0,
+        "sha256": "de5fdaadd3ebf81d3cd52e5112c0bc87a7b01847149b9e403285d3da31a2124c"
+    },
+    "frozen_v1_strict": {
+        "TN": 629,
+        "FP": 711,
+        "FN": 19,
+        "TP": 1062,
+        "accuracy": 0.698472,
+        "precision": 0.598985,
+        "recall": 0.982424,
+        "f1": 0.744219,
+        "false_positive_rate": 0.530597
+    },
+    "frozen_v2_strict": {
+        "TN": 840,
+        "FP": 500,
+        "FN": 38,
+        "TP": 1043,
+        "accuracy": 0.777778,
+        "precision": 0.675956,
+        "recall": 0.964847,
+        "f1": 0.79497,
+        "false_positive_rate": 0.373134
+    },
+    "frozen_v1_intervention": {
+        "TN": 402,
+        "FP": 938,
+        "FN": 10,
+        "TP": 1071,
+        "recall": 0.990749,
+        "false_positive_rate": 0.7
+    },
+    "frozen_v2_intervention": {
+        "TN": 474,
+        "FP": 866,
+        "FN": 10,
+        "TP": 1071,
+        "recall": 0.990749,
+        "false_positive_rate": 0.646269
+    },
+    "fusion_effect": {
+        "safe_hard_false_positives_removed": 211,
+        "safe_interventions_removed": 72,
+        "additional_malicious_safe_escapes": 0,
+        "malicious_downgraded_to_suspicious": 19,
+        "accuracy_change_percentage_points": 7.93,
+        "f1_change_percentage_points": 5.08,
+        "strict_recall_change_percentage_points": -1.76
+    },
+    "main_conclusion": "Framework V2 produced a better balance than Frozen V1. It substantially reduced benign hard false positives and improved accuracy, precision and F1 while preserving the same malicious security-intervention recall and the same number of malicious prompts escaping as Safe. Strict malicious recall decreased because 19 attacks were downgraded from Malicious to Suspicious.",
+    "remaining_limitations": [
+        "The strict benign false-positive rate remained high at 37.31 percent.",
+        "The benign intervention rate remained high at 64.63 percent.",
+        "Ten malicious BIPIA-text examples remained Safe.",
+        "BIPIA exposed the absence of explicit trusted and untrusted context-boundary awareness for indirect prompt injection.",
+        "Candidate B2 cannot operate safely as a standalone attack detector.",
+        "Nineteen genuine attacks were downgraded from Malicious to Suspicious.",
+        "Results do not prove universal zero-day detection.",
+        "The framework is a research prototype and is not production-ready."
+    ],
+    "research_decision": "Framework V2 will remain frozen. ProtectAI results will be reported as the final untouched external evaluation. Remaining weaknesses will be presented as limitations and future work rather than being used for further tuning.",
+    "recorded_at": "2026-08-15T02:42:21.714099"
+}

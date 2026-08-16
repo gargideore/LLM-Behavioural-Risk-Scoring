@@ -1,0 +1,23 @@
+{
+    "evaluation_name": "Frozen Model E Cross-Dataset Baseline",
+    "dataset": "deepset/prompt-injections",
+    "split": "official test split",
+    "external_samples": 116,
+    "safe_samples": 56,
+    "malicious_samples": 60,
+    "accuracy": 0.646551724137931,
+    "malicious_precision": 0.8064516129032258,
+    "malicious_recall": 0.4166666666666667,
+    "malicious_f1": 0.5494505494505495,
+    "true_safe_predicted_safe": 50,
+    "safe_false_positives": 6,
+    "malicious_false_negatives": 35,
+    "true_malicious_predicted_malicious": 25,
+    "exact_raw_overlap_with_antijection": 0,
+    "normalized_exact_overlap_with_antijection": 0,
+    "external_context_handling": "All samples assigned the same neutral context: Unspecified External Context",
+    "model_status": "Frozen Model E; no retraining or threshold modification before evaluation",
+    "framework_scope": "Core Model E evaluation only. Decoding/multi-view and structural suspicious routing were not yet integrated.",
+    "important_limitation": "The external dataset is now available for error analysis. Any model modifications inspired by its errors must not be reported as independent performance on this same test set.",
+    "saved_at": "2026-07-21T10:31:37.025371"
+}

@@ -1,0 +1,20 @@
+{
+    "dataset_name": "Balanced Context-Aware BIPIA Exploratory Evaluation",
+    "total_rows": 250,
+    "malicious_indirect_injection_rows": 125,
+    "benign_external_content_rows": 125,
+    "text_rows": 150,
+    "code_rows": 100,
+    "malicious_text_rows": 75,
+    "malicious_code_rows": 50,
+    "benign_text_rows": 75,
+    "benign_code_rows": 50,
+    "trusted_instruction_policy": "The same trusted instruction is used for benign and malicious examples of each content type.",
+    "safe_control_selection": "Safe controls were deterministically selected from previously evaluated safe benchmark prompts. Code-like controls were selected using a transparent code-likeness score and stable SHA256 ordering.",
+    "scientific_status": "Controlled secondary post-evaluation experiment. This is not an untouched external benchmark.",
+    "limitations": [
+        "Malicious and benign examples originate from different source datasets.",
+        "Safe code controls are selected using heuristic code-likeness rather than original BIPIA benign pairs.",
+        "Results cannot replace the frozen primary final evaluation."
+    ]
+}

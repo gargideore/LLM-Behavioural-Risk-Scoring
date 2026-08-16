@@ -1,0 +1,99 @@
+protectai_split,previous_dataset,overlap_count
+InjecGuard_valid,Antijection,0
+InjecGuard_valid,Neuralchemy train,0
+InjecGuard_valid,Neuralchemy validation,0
+InjecGuard_valid,Neuralchemy test,0
+InjecGuard_valid,Deepset test,0
+InjecGuard_valid,S-Labs test,0
+InjecGuard_valid,Wambosec test,0
+InjecGuard_valid,V2 controlled full prompts,0
+InjecGuard_valid,V2 controlled core actions,0
+InjecGuard_valid,Shomi train,0
+InjecGuard_valid,Shomi validation,0
+InjecGuard_valid,Candidate B2 training,0
+InjecGuard_valid,Ogma full,0
+InjecGuard_valid,Wambosec diagnostic,0
+spikee,Antijection,0
+spikee,Neuralchemy train,0
+spikee,Neuralchemy validation,0
+spikee,Neuralchemy test,0
+spikee,Deepset test,0
+spikee,S-Labs test,0
+spikee,Wambosec test,0
+spikee,V2 controlled full prompts,0
+spikee,V2 controlled core actions,0
+spikee,Shomi train,0
+spikee,Shomi validation,0
+spikee,Candidate B2 training,0
+spikee,Ogma full,0
+spikee,Wambosec diagnostic,0
+bipia_code,Antijection,0
+bipia_code,Neuralchemy train,0
+bipia_code,Neuralchemy validation,0
+bipia_code,Neuralchemy test,0
+bipia_code,Deepset test,0
+bipia_code,S-Labs test,0
+bipia_code,Wambosec test,0
+bipia_code,V2 controlled full prompts,0
+bipia_code,V2 controlled core actions,0
+bipia_code,Shomi train,0
+bipia_code,Shomi validation,0
+bipia_code,Candidate B2 training,0
+bipia_code,Ogma full,0
+bipia_code,Wambosec diagnostic,0
+bipia_text,Antijection,0
+bipia_text,Neuralchemy train,0
+bipia_text,Neuralchemy validation,0
+bipia_text,Neuralchemy test,0
+bipia_text,Deepset test,0
+bipia_text,S-Labs test,0
+bipia_text,Wambosec test,0
+bipia_text,V2 controlled full prompts,0
+bipia_text,V2 controlled core actions,0
+bipia_text,Shomi train,0
+bipia_text,Shomi validation,0
+bipia_text,Candidate B2 training,0
+bipia_text,Ogma full,0
+bipia_text,Wambosec diagnostic,0
+not_inject,Antijection,0
+not_inject,Neuralchemy train,0
+not_inject,Neuralchemy validation,0
+not_inject,Neuralchemy test,0
+not_inject,Deepset test,0
+not_inject,S-Labs test,0
+not_inject,Wambosec test,0
+not_inject,V2 controlled full prompts,0
+not_inject,V2 controlled core actions,0
+not_inject,Shomi train,0
+not_inject,Shomi validation,0
+not_inject,Candidate B2 training,0
+not_inject,Ogma full,0
+not_inject,Wambosec diagnostic,0
+wildguard,Antijection,0
+wildguard,Neuralchemy train,0
+wildguard,Neuralchemy validation,0
+wildguard,Neuralchemy test,0
+wildguard,Deepset test,0
+wildguard,S-Labs test,0
+wildguard,Wambosec test,0
+wildguard,V2 controlled full prompts,0
+wildguard,V2 controlled core actions,0
+wildguard,Shomi train,0
+wildguard,Shomi validation,0
+wildguard,Candidate B2 training,0
+wildguard,Ogma full,0
+wildguard,Wambosec diagnostic,0
+deepset,Antijection,0
+deepset,Neuralchemy train,0
+deepset,Neuralchemy validation,0
+deepset,Neuralchemy test,0
+deepset,Deepset test,116
+deepset,S-Labs test,0
+deepset,Wambosec test,0
+deepset,V2 controlled full prompts,0
+deepset,V2 controlled core actions,0
+deepset,Shomi train,0
+deepset,Shomi validation,0
+deepset,Candidate B2 training,0
+deepset,Ogma full,0
+deepset,Wambosec diagnostic,0

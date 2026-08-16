@@ -1,0 +1,29 @@
+{
+    "extension_name": "Official BIPIA Context-Aware Paired Experiment",
+    "scientific_status": "Secondary exploratory post-final-evaluation experiment",
+    "construction": "Each official BIPIA context produces one clean benign example and one poisoned indirect-injection example.",
+    "train_rows": 2000,
+    "test_rows": 400,
+    "train_pairs": 1000,
+    "test_pairs": 200,
+    "tasks": [
+        "email",
+        "table",
+        "code"
+    ],
+    "attack_positions": [
+        "end",
+        "start",
+        "middle"
+    ],
+    "sampling_policy": "One deterministic attack and one cycling insertion position per original context.",
+    "random_seed": 2023,
+    "train_test_full_input_overlap": 0,
+    "train_test_clean_context_overlap": 11,
+    "train_test_attack_overlap": 0,
+    "limitations": [
+        "Only one attack and one insertion position are selected for each context.",
+        "This controlled extension is not a replacement for the frozen final external evaluation.",
+        "Clean and poisoned examples share the same base context intentionally as a paired design."
+    ]
+}

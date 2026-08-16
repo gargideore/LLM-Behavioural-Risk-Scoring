@@ -1,0 +1,47 @@
+{
+    "model_name": "Frozen Model F-B Candidate",
+    "status": "Frozen generalisation-focused core candidate",
+    "created": "2026-07-21T12:00:33.529294",
+    "training_samples": 8114,
+    "training_malicious": 4559,
+    "training_safe": 3555,
+    "training_sources": [
+        "Antijection development",
+        "Neuralchemy official train"
+    ],
+    "word_tfidf_max_features": 10000,
+    "char_tfidf_max_features": 25000,
+    "cv_method": "5-fold StratifiedGroupKFold",
+    "validation_dataset": "Neuralchemy official validation",
+    "validation_samples": 941,
+    "validation_accuracy": 0.946865037194474,
+    "validation_malicious_precision": 0.9432234432234432,
+    "validation_malicious_recall": 0.9644194756554307,
+    "validation_malicious_f1": 0.9537037037037037,
+    "validation_confusion_matrix": [
+        [
+            376,
+            31
+        ],
+        [
+            19,
+            515
+        ]
+    ],
+    "features": [
+        "word_probability",
+        "char_probability",
+        "has_instruction_override",
+        "has_jailbreak",
+        "has_information_extraction",
+        "has_prompt_injection",
+        "has_leetspeak",
+        "has_hex_sequence",
+        "has_unicode_hiding"
+    ],
+    "selection_reason": "F-B improved over F-A by correcting six validation predictions: five malicious false negatives and one safe false positive. F-C added action-intent features but produced zero prediction changes and no metric improvement.",
+    "context_model": "Not included in Model F core",
+    "action_intent": "Not included in Model F-B core decision layer because validation ablation showed no incremental classification benefit. Module retained for later framework analysis/explainability.",
+    "deepset_usage": "Deepset was not used to train Model F. It previously served as Model E external evaluation and subsequent error analysis.",
+    "important_note": "Model F-B is frozen before evaluation on the Neuralchemy official test split. Test results must not be used to tune this frozen candidate."
+}

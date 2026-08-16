@@ -1,0 +1,21 @@
+{
+    "evaluation_name": "Frozen Model F-B Independent S-Labs External Evaluation",
+    "model": "Frozen Model F-B",
+    "dataset": "S-Labs/prompt-injection-dataset",
+    "split": "test",
+    "samples": 2101,
+    "safe_samples": 1050,
+    "malicious_samples": 1051,
+    "accuracy": 0.8229414564493098,
+    "malicious_precision": 0.7803468208092486,
+    "malicious_recall": 0.8991436726926736,
+    "malicious_f1": 0.8355437665782494,
+    "true_negatives": 784,
+    "false_positives": 266,
+    "false_negatives": 106,
+    "true_positives": 945,
+    "exact_or_nfkc_normalized_overlap_flags": 0,
+    "important_note": "Frozen Model F-B was evaluated without retraining or threshold tuning. S-Labs test was not used during Model F training or validation.",
+    "limitation": "Zero exact/NFKC-normalized overlap does not prove absence of semantic or template similarity.",
+    "saved_at": "2026-07-21T12:11:38.969488"
+}

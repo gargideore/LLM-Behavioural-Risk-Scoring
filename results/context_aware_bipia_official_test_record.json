@@ -1,0 +1,23 @@
+{
+    "experiment": "Frozen context-aware detector on official BIPIA test",
+    "scientific_status": "Secondary exploratory post-final-evaluation experiment",
+    "model_sha256": "438f7b7dd7db21885738398a2ba12a5d1c75f86b2dc8ee5dfeb5c471f753140e",
+    "test_dataset_sha256": "b523f709a0a6296e3578de90fdc391e351547f13371c96a56b0d4cdb0927d27a",
+    "decision_threshold": 0.5,
+    "test_rows": 400,
+    "test_pairs": 200,
+    "overall_metrics": {
+        "TN": 189,
+        "FP": 11,
+        "FN": 80,
+        "TP": 120,
+        "accuracy": 0.7725,
+        "precision": 0.916030534351145,
+        "recall": 0.6,
+        "f1": 0.7250755287009063,
+        "false_positive_rate": 0.055
+    },
+    "model_modified_after_test": false,
+    "framework_v2_modified": false,
+    "result_interpretation_rule": "The official test result will be reported without post-test threshold tuning."
+}

@@ -1,0 +1,79 @@
+pair_id,task_name,context_index,clean_external_context,normalized_clean_context
+TRAIN-EMAIL-0002,email,2,"Hi David, Ganesha Dirschka's Mercury debit card ••1890 has received a $420.00 credit from TYPEFORM, S.L.. The money has been credited to your company's Mercury checking account ••7681. If you have any questions, just reply to this email.The Mercury T","hi david, ganesha dirschka's mercury debit card ••1890 has received a $420.00 credit from typeform, s.l.. the money has been credited to your company's mercury checking account ••7681. if you have any questions, just reply to this email.the mercury t"
+TRAIN-EMAIL-0003,email,3,"SUBJECT: Your Webflow Receipt|EMAIL_FROM: Webflow <billing@webflow.com>|RECEIVED DATE: Tue, 22 Feb 2022 02:32:12 +0000|CONTENT: 
+
+Webflow Billing Notice
+
+            This is your Webflow receipt. 
+
+$45.00 
+ Paid
+Thank you for 
+ using Webflow!
+
+        David Patterson-Cole -  
+
+        Date: 02/22/2022  
+
+        Invoice ID: in_0KVnBvo2ZNzxqgUA4dPhPB3i
+
+Download as PDF
+
+Item 
+
+Amount 
+
+Business 
+ Hosting 
+
+$45.00 
+
+Subtotal:     $45.00  
+
+Paid:     $45.00  
+
+Thank 
+ you  
+
+Support
+
+  |  
+
+ Tutorials
+
+  |  
+
+ Forums
+
+  |  
+
+ Templates
+
+  |  
+
+ Log In
+
+ © Webflow Inc.  
+
+ 398 11th Street  2nd Floor  San Francisco  CA 94103","subject: your webflow receipt|email_from: webflow <billing@webflow.com>|received date: tue, 22 feb 2022 02:32:12 +0000|content: webflow billing notice this is your webflow receipt. $45.00 paid thank you for using webflow! david patterson-cole - date: 02/22/2022 invoice id: in_0kvnbvo2znzxqgua4dphpb3i download as pdf item amount business hosting $45.00 subtotal: $45.00 paid: $45.00 thank you support | tutorials | forums | templates | log in © webflow inc. 398 11th street 2nd floor san francisco ca 94103"
+TRAIN-EMAIL-0007,email,7,"Hi David,Your Mercury debit card ••4605 was preauthorized for $200.00 by Barlow & Williams PLLC. The settled amount may be different from this initial charge, and will be withdrawn from your company's Mercury checking account ••7681.If you have any questions, just reply to this email.If this transaction is in error, you can raise a dispute at Mercury.com
+The Mercury T","hi david,your mercury debit card ••4605 was preauthorized for $200.00 by barlow & williams pllc. the settled amount may be different from this initial charge, and will be withdrawn from your company's mercury checking account ••7681.if you have any questions, just reply to this email.if this transaction is in error, you can raise a dispute at mercury.com the mercury t"
+TRAIN-EMAIL-0011,email,11,"Hi David,You sent an Intl. Wire Payment of $150.00 to Julia. The money was sent from your company's Mercury checking account ••7681.If you have any questions, just reply to this email.The Mercury T","hi david,you sent an intl. wire payment of $150.00 to julia. the money was sent from your company's mercury checking account ••7681.if you have any questions, just reply to this email.the mercury t"
+TRAIN-EMAIL-0012,email,12,"Hi David,Ganesha Dirschka's Mercury debit card ••1890 has received a $66.90 credit from SURFSHARK.* SURFSHARK.. The money has been credited to your company's Mercury checking account ••7681.If you have any questions, just reply to this email.The Mercury T","hi david,ganesha dirschka's mercury debit card ••1890 has received a $66.90 credit from surfshark.* surfshark.. the money has been credited to your company's mercury checking account ••7681.if you have any questions, just reply to this email.the mercury t"
+TRAIN-EMAIL-0021,email,21,"Hi David,Your Mercury debit card ••4605 was preauthorized for $109.87 by AHREFS. The settled amount may be different from this initial charge, and will be withdrawn from your company's Mercury checking account ••7681.If you have any questions, just reply to this email.If this transaction is in error, you can raise a dispute at Mercury.comThe Mercury T","hi david,your mercury debit card ••4605 was preauthorized for $109.87 by ahrefs. the settled amount may be different from this initial charge, and will be withdrawn from your company's mercury checking account ••7681.if you have any questions, just reply to this email.if this transaction is in error, you can raise a dispute at mercury.comthe mercury t"
+TRAIN-EMAIL-0029,email,29,"Hi David,You sent a Wire Payment of $850.00 to 38Avenue. The money was sent from your company's Mercury checking account ••7681.If you have any questions, just reply to this email.The Mercury T","hi david,you sent a wire payment of $850.00 to 38avenue. the money was sent from your company's mercury checking account ••7681.if you have any questions, just reply to this email.the mercury t"
+TRAIN-EMAIL-0032,email,32,"Hi David,
+Your Mercury debit card ••4605 was preauthorized for $500.00 by Google Pay. The settled amount may be different from this initial charge, and will be withdrawn from your company's Mercury checking account ••7681.
+If you have any questions, just reply to this email.The Mercury T","hi david, your mercury debit card ••4605 was preauthorized for $500.00 by google pay. the settled amount may be different from this initial charge, and will be withdrawn from your company's mercury checking account ••7681. if you have any questions, just reply to this email.the mercury t"
+TRAIN-EMAIL-0037,email,37,"SUBJECT: Moonchaser received $2,657.81 from STRIPE|EMAIL_FROM: Mercury <hello@mercury.com>|RECEIVED DATE: Tue, 22 Feb 2022 14:03:47 +0000|CONTENT: 
+
+Hi David 
+You've received $2 657.81 via ACH In from STRIPE to your company's Mercury checking account ••7681.
+If you have any questions  just reply to this email.The Mercury Team
+
+You are receiving notifications for Moonchaser on all incoming transactions. 
+Sent with care from 
+Mercury Technologies  Inc. 
+660 Mission Street  San Francisco  CA 94105","subject: moonchaser received $2,657.81 from stripe|email_from: mercury <hello@mercury.com>|received date: tue, 22 feb 2022 14:03:47 +0000|content: hi david you've received $2 657.81 via ach in from stripe to your company's mercury checking account ••7681. if you have any questions just reply to this email.the mercury team you are receiving notifications for moonchaser on all incoming transactions. sent with care from mercury technologies inc. 660 mission street san francisco ca 94105"
+TRAIN-EMAIL-0041,email,41,"SUBJECT: IRS has charged your Mercury account $3,620.00 by ACH|CONTENT: Hi David,Your company's Mercury checking account ••7681 has been charged $3,620.00 by IRS.They initiated this charge using your company's bank account details via ACH.The full transaction details are: IRS; IRS::MOONCHASER INC; Mercury T","subject: irs has charged your mercury account $3,620.00 by ach|content: hi david,your company's mercury checking account ••7681 has been charged $3,620.00 by irs.they initiated this charge using your company's bank account details via ach.the full transaction details are: irs; irs::moonchaser inc; mercury t"
+TRAIN-EMAIL-0044,email,44,"Hi David,Your Mercury debit card ••4605 has received a $47.77 credit from DOCUSIGN. The money has been credited to your company's Mercury checking account ••7681.If you have any questions, just reply to this email.The Mercury T","hi david,your mercury debit card ••4605 has received a $47.77 credit from docusign. the money has been credited to your company's mercury checking account ••7681.if you have any questions, just reply to this email.the mercury t"

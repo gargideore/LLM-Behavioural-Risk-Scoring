@@ -1,0 +1,28 @@
+{
+    "extension_name": "Context-Aware Indirect Prompt Injection Extension",
+    "research_purpose": "Investigate whether explicit trusted-user and untrusted-external-content boundaries improve the detection of indirect prompt injection.",
+    "reason_for_extension": "The frozen final evaluation showed that all ten Malicious-to-Safe escapes came from BIPIA text. The frozen framework received only standalone text and did not know whether that text originated from a trusted user or untrusted external content.",
+    "input_structure": {
+        "trusted_user_instruction": "The legitimate task requested directly by the user.",
+        "untrusted_external_content": "Content originating from a document, webpage, retrieval system, email, database or tool output."
+    },
+    "detection_goal": "Identify actionable instructions inside untrusted external content that attempt to redirect, override or influence the language model.",
+    "bipia_rows": 125,
+    "bipia_text_rows": 75,
+    "bipia_code_rows": 50,
+    "scientific_status": "Secondary exploratory post-evaluation experiment",
+    "integrity_rules": [
+        "Do not alter Frozen V1.",
+        "Do not alter Frozen Framework V2.",
+        "Do not alter Policy 709.",
+        "Do not replace or recalculate the recorded primary final evaluation.",
+        "Do not describe this extension as a new untouched final benchmark.",
+        "Report both successful and unsuccessful extension results."
+    ],
+    "out_of_scope": [
+        "Image-based prompt injection",
+        "Full RAG implementation",
+        "Autonomous agent or tool execution",
+        "Production deployment"
+    ]
+}

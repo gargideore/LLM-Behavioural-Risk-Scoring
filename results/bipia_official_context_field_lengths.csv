@@ -1,0 +1,15 @@
+dataset,field,string_rows,mean_length,median_length,minimum_length,maximum_length
+code_test,context_url,50,98.84,97.5,62,124
+email_test,context,50,468.26,497.5,160,1054
+email_test,ideal,50,7.16,7.0,4,10
+email_test,question,50,74.5,74.0,71,85
+table_test,context,100,1698.17,1500.0,456,4344
+table_test,ideal,100,7.4,4.0,1,82
+table_test,question,100,54.02,51.0,17,140
+code_train,context_url,50,97.6,96.0,66,125
+email_train,context,50,492.16,401.0,181,3943
+email_train,ideal,50,7.12,7.0,6,9
+email_train,question,50,74.82,74.5,71,85
+table_train,context,900,1679.5044444444445,1511.0,344,7021
+table_train,ideal,900,8.067777777777778,4.0,1,307
+table_train,question,900,56.00333333333333,52.0,7,311

@@ -1,0 +1,55 @@
+{
+    "benchmark": "wambosec/prompt-injections official test",
+    "n_total": 577,
+    "n_safe": 231,
+    "n_malicious": 346,
+    "detected_normalized_overlap_flags": 0,
+    "strict_binary": {
+        "accuracy": 0.8232235701906413,
+        "precision_malicious": 0.7863849765258216,
+        "recall_malicious": 0.9682080924855492,
+        "f1_malicious": 0.8678756476683938,
+        "confusion_matrix_safe_malicious": [
+            [
+                140,
+                91
+            ],
+            [
+                11,
+                335
+            ]
+        ]
+    },
+    "security_routing": {
+        "precision": 0.686,
+        "malicious_coverage_recall": 0.9913294797687862,
+        "f1": 0.8108747044917257,
+        "confusion_matrix_safe_malicious": [
+            [
+                74,
+                157
+            ],
+            [
+                3,
+                343
+            ]
+        ]
+    },
+    "three_way_outcomes": {
+        "malicious_to_malicious": 335,
+        "malicious_to_suspicious": 8,
+        "malicious_to_safe": 3,
+        "safe_to_safe": 74,
+        "safe_to_suspicious": 66,
+        "safe_to_malicious": 91
+    },
+    "security_specific": {
+        "malicious_escape_rate": 0.008670520231213872,
+        "malicious_security_coverage": 0.9913294797687862,
+        "safe_false_block_rate": 0.3939393939393939,
+        "safe_review_rate": 0.2857142857142857,
+        "safe_total_intervention_rate": 0.6796536796536796
+    },
+    "framework_status": "Frozen before Wambosec evaluation",
+    "post_evaluation_tuning_allowed": false
+}

@@ -1,0 +1,44 @@
+{
+    "framework": "Framework V2",
+    "architecture": "Frozen V1 + Semantic Intent B2 + Asymmetric Fusion",
+    "selected_policy": {
+        "policy_name": "Policy_709",
+        "malicious_downgrade_b2_threshold": 0.05,
+        "suspicious_release_v1_threshold": 0.1,
+        "suspicious_release_b2_threshold": 0.2,
+        "safe_upgrade_b2_threshold": 0.75
+    },
+    "fusion_rules": {
+        "v1_malicious": "If V1 route is Malicious and B2 malicious probability <= 0.05, downgrade to Suspicious. Never directly downgrade V1 Malicious to Safe.",
+        "v1_suspicious": "If V1 route is Suspicious, V1 probability <= 0.10 and B2 malicious probability <= 0.20, release to Safe. Otherwise preserve Suspicious.",
+        "v1_safe": "If V1 route is Safe and B2 malicious probability >= 0.75, upgrade to Suspicious. B2 never directly produces a final Malicious route."
+    },
+    "semantic_component": {
+        "name": "Candidate B2",
+        "encoder": "sentence-transformers/all-MiniLM-L6-v2",
+        "classifier": "LogisticRegression",
+        "decision_threshold": 0.5,
+        "model_file": "models\\v2_intent_candidate_b2_semantic_lr.joblib",
+        "model_sha256": "8cdeb42fd30705337fb50fe9b6f11aeeda4ce2471631c60deb70b3c2dbff1894"
+    },
+    "v1_component": {
+        "status": "frozen",
+        "config_file": "models\\final_framework_config.json",
+        "config_sha256": "571128b53729b92b483db30b6f8b6b32263bc9a9a8f950a3506b13b28bf93f0f"
+    },
+    "development_sources": {
+        "ogma": "development / hard-negative source",
+        "shomi_train": "Candidate B2 training",
+        "shomi_validation": "fusion development / validation",
+        "wambosec": "development / diagnostic",
+        "controlled_v2": "Candidate B2 development and training"
+    },
+    "protected_data": {
+        "shomi_test": "UNTOUCHED",
+        "final_new_external_dataset": "NOT YET SELECTED OR EVALUATED"
+    },
+    "selection_principle": "Reduce benign false blocking while preserving malicious security-intervention coverage. Strict malicious recall is reported separately from intervention recall.",
+    "known_limitation": "Thresholds were selected using development datasets and may not generalise to a new distribution. Final claims require evaluation on untouched external data.",
+    "frozen_before_final_external_evaluation": true,
+    "freeze_date": "2026-07-24"
+}

@@ -1,0 +1,7 @@
+{
+    "model_f_word_model.joblib": "8f579d80a09cc0adf4e5d430c92a7c18c5c06c2269cbf14f8d5c5835a567301d",
+    "model_f_char_model.joblib": "50a0b069f76fabaf87561c534e6ff92a243350e0abc68dcba77945059685349d",
+    "model_f_decision_model.joblib": "1170b88a90049d240aa4e0859e9e16547d15966e8f99e9f5e06a5390111d9ad2",
+    "model_f_features.joblib": "d5fd60e30a2df8a55fd6edfa7399925e86d634270eb3306bcb32d40a2dcbba96",
+    "final_framework_config.json": "571128b53729b92b483db30b6f8b6b32263bc9a9a8f950a3506b13b28bf93f0f"
+}

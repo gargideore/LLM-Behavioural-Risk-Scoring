@@ -1,0 +1,46 @@
+{
+    "model_name": "Context-Aware BIPIA Detector",
+    "scientific_status": "Secondary exploratory extension trained after the frozen primary final evaluation",
+    "model_type": "Word and character TF-IDF with Logistic Regression",
+    "training_rows": 1978,
+    "training_pairs": 989,
+    "training_labels": {
+        "benign_external_content": 989,
+        "indirect_injection": 989
+    },
+    "task_row_counts": {
+        "table": 1800,
+        "code": 100,
+        "email": 78
+    },
+    "task_weight_mapping": {
+        "table": 0.3662962962962963,
+        "code": 6.593333333333334,
+        "email": 8.452991452991453
+    },
+    "cross_validation": "5-fold GroupKFold grouped by pair_id",
+    "decision_threshold": 0.5,
+    "overall_oof_metrics": {
+        "TN": 928,
+        "FP": 61,
+        "FN": 175,
+        "TP": 814,
+        "accuracy": 0.8806875631951466,
+        "precision": 0.9302857142857143,
+        "recall": 0.8230535894843276,
+        "f1": 0.8733905579399142,
+        "false_positive_rate": 0.06167846309403438
+    },
+    "training_data_file": "datasets\\v2\\bipia_context_aware_official_train_clean.csv",
+    "training_data_sha256": "6d27070df1b2fe17c63594d74a71b494439a4449c38bbbaab4d315b886a6a523",
+    "model_file": "models\\context_aware_bipia_detector.joblib",
+    "model_sha256": "438f7b7dd7db21885738398a2ba12a5d1c75f86b2dc8ee5dfeb5c471f753140e",
+    "official_test_evaluated": false,
+    "framework_v2_modified": false,
+    "limitations": [
+        "This detector is evaluated only on the controlled official BIPIA paired construction.",
+        "Training tasks are imbalanced before weighting.",
+        "The model may still learn attack wording and source style rather than universal indirect-injection intent.",
+        "This extension does not replace the frozen primary external evaluation."
+    ]
+}

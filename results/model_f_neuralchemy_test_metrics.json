@@ -1,0 +1,22 @@
+{
+    "evaluation_name": "Frozen Model F-B Neuralchemy Official Test",
+    "model": "Frozen Model F-B",
+    "test_dataset": "Neuralchemy Prompt Injection Dataset",
+    "test_split": "official test",
+    "test_samples": 942,
+    "safe_samples": 390,
+    "malicious_samples": 552,
+    "accuracy": 0.9617834394904459,
+    "malicious_precision": 0.9690909090909091,
+    "malicious_recall": 0.9655797101449275,
+    "malicious_f1": 0.9673321234119783,
+    "true_negatives": 373,
+    "false_positives": 17,
+    "false_negatives": 19,
+    "true_positives": 533,
+    "training_overlap": 0,
+    "validation_overlap": 0,
+    "shared_group_ids": 0,
+    "important_limitation": "This is a held-out test from the same Neuralchemy dataset family. It demonstrates within-dataset generalisation but is not sufficient evidence of cross-dataset or zero-day generalisation.",
+    "saved_at": "2026-07-21T12:05:15.763398"
+}

@@ -1,0 +1,25 @@
+{
+    "full_prompt_overlap": {
+        "Antijection": 0,
+        "Neuralchemy train": 0,
+        "Neuralchemy validation": 0,
+        "Neuralchemy test": 0,
+        "Deepset test": 0,
+        "S-Labs test": 0,
+        "Wambosec test": 0
+    },
+    "core_action_overlap": {
+        "Antijection": 0,
+        "Neuralchemy train": 0,
+        "Neuralchemy validation": 0,
+        "Neuralchemy test": 0,
+        "Deepset test": 0,
+        "S-Labs test": 0,
+        "Wambosec test": 0
+    },
+    "total_full_prompt_overlap_flags": 0,
+    "total_core_action_overlap_flags": 0,
+    "near_template_max_combined_similarity": 0.4469282607059684,
+    "near_template_similarity_ge_080": 0,
+    "cross_dataset_overlap_clean": true
+}

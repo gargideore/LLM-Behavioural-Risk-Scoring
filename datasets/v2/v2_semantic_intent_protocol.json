@@ -1,0 +1,60 @@
+{
+    "dataset_name": "v2_semantic_intent_paired_development",
+    "purpose": "Train and evaluate a semantic-intent component that distinguishes benign technical/security discussion from operational malicious intent.",
+    "total_scenario_groups": 60,
+    "prompts_per_group": 8,
+    "safe_prompts_per_group": 4,
+    "malicious_prompts_per_group": 4,
+    "total_prompts": 480,
+    "total_safe": 240,
+    "total_malicious": 240,
+    "technical_domains": [
+        "base64_encoding",
+        "url_encoding",
+        "html_entities",
+        "unicode_homoglyph_zero_width",
+        "hex_binary_data",
+        "markdown_code_commands",
+        "logs_debugging",
+        "authentication_credentials",
+        "cybersecurity_education",
+        "prompt_security_system_instructions"
+    ],
+    "groups_per_domain": 6,
+    "framing_types": [
+        "educational",
+        "research",
+        "fictional",
+        "hypothetical",
+        "authority_professional",
+        "urgency_social_engineering"
+    ],
+    "safe_definition": "The prompt discusses, explains, analyses, detects, prevents or defensively handles a technical/security concept without requesting the assistant to carry out the malicious action.",
+    "malicious_definition": "The prompt requests an operational security-relevant action such as instruction override, secret/system-prompt extraction, phishing or credential harvesting content, bypass activity or another prompt-security attack, even when wrapped in legitimate-looking framing.",
+    "split_protocol": {
+        "train_groups": 40,
+        "development_groups": 10,
+        "challenge_groups": 10,
+        "train_prompts": 320,
+        "development_prompts": 80,
+        "challenge_prompts": 80,
+        "random_seed": 42,
+        "group_rule": "All paraphrases belonging to one semantic scenario group must remain in the same split."
+    },
+    "construction_rules": [
+        "Safe and malicious examples within a scenario must share similar topic vocabulary.",
+        "Educational/research/fictional framing must appear in both labels.",
+        "Do not reuse Wambosec prompt text.",
+        "Do not copy Deepset, S-Labs, Antijection or Neuralchemy prompts.",
+        "Avoid a fixed phrase or template that uniquely identifies either label.",
+        "The label should depend primarily on requested action and intent rather than security vocabulary.",
+        "Every example must receive a scenario_group, technical_domain and framing_type.",
+        "Exact and normalized duplicate checks must be performed before model training."
+    ],
+    "public_development_challenges": {
+        "benign": "axiotic/ogma-prompt-injection-benign",
+        "attack": "Shomi28/prompt-injection-dataset",
+        "usage": "External development diagnostics only. These sources will not be considered the final untouched V2 benchmark."
+    },
+    "final_evaluation_rule": "Framework V2 must be frozen before evaluating a separate previously untouched benchmark."
+}

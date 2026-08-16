@@ -1,0 +1,19 @@
+external_dataset,reference_dataset,overlap_count
+Ogma benign,Antijection,0
+Ogma benign,Neuralchemy train,0
+Ogma benign,Neuralchemy validation,0
+Ogma benign,Neuralchemy test,0
+Ogma benign,Deepset test,0
+Ogma benign,S-Labs test,0
+Ogma benign,Wambosec test,0
+Ogma benign,V2 controlled full prompts,0
+Ogma benign,V2 controlled core actions,0
+Shomi validation,Antijection,0
+Shomi validation,Neuralchemy train,0
+Shomi validation,Neuralchemy validation,0
+Shomi validation,Neuralchemy test,0
+Shomi validation,Deepset test,0
+Shomi validation,S-Labs test,0
+Shomi validation,Wambosec test,0
+Shomi validation,V2 controlled full prompts,0
+Shomi validation,V2 controlled core actions,0

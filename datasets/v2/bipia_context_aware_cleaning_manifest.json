@@ -1,0 +1,15 @@
+{
+    "original_training_rows": 2000,
+    "original_training_pairs": 1000,
+    "overlapping_normalized_clean_contexts": 11,
+    "removed_training_pairs": 11,
+    "removed_training_rows": 22,
+    "clean_training_rows": 1978,
+    "clean_training_pairs": 989,
+    "test_rows_unchanged": 400,
+    "final_full_input_overlap": 0,
+    "final_clean_context_overlap": 0,
+    "final_attack_text_overlap": 0,
+    "test_dataset_modified": false,
+    "reason": "Training pairs whose normalized clean external context appeared in the official test set were removed to prevent base-context leakage."
+}

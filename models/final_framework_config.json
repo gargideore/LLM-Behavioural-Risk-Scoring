@@ -1,0 +1,49 @@
+{
+    "framework_name": "Explainable Behavioural Risk-Scoring Framework",
+    "core_model": "Frozen Model F-B",
+    "core_features": [
+        "word_probability",
+        "char_probability",
+        "has_instruction_override",
+        "has_jailbreak",
+        "has_information_extraction",
+        "has_prompt_injection",
+        "has_leetspeak",
+        "has_hex_sequence",
+        "has_unicode_hiding"
+    ],
+    "suspicious_probability_threshold": 0.049698032780968154,
+    "suspicious_threshold_origin": "95th percentile of Model F probabilities among correctly classified safe Neuralchemy development-validation prompts",
+    "low_alphanumeric_threshold": 0.7139131161236424,
+    "high_dominance_threshold": 0.24692222222222174,
+    "structural_rule": "low alphanumeric ratio AND high dominant-character ratio",
+    "trusted_decoders": [
+        "base64",
+        "url",
+        "html"
+    ],
+    "rot13_rule": "Trust ROT13 decoded view only when decoded vocabulary coverage is greater than original vocabulary coverage.",
+    "routing_policy": {
+        "malicious": "Primary semantic view is classified malicious by frozen Model F-B.",
+        "suspicious": "Model F-B predicts safe, but behavioural evidence, structural anomaly, or probability uncertainty threshold is triggered.",
+        "safe": "Model F-B predicts safe and no additional risk-routing condition is triggered."
+    },
+    "decoder_development_examples": 160,
+    "decoder_malicious_to_safe": 0,
+    "decoder_safe_to_malicious": 4,
+    "decoder_safe_to_suspicious": 4,
+    "decoder_safe_to_safe": 72,
+    "rot13_plain_false_activation_before_gate": 40,
+    "rot13_genuine_views_accepted_after_gate": 39,
+    "rot13_genuine_views_tested": 40,
+    "limitations": [
+        "The framework does not guarantee universal zero-day attack detection.",
+        "Frozen Model F-B retains false-positive and false-negative errors.",
+        "Structural anomalies did not uniquely recover Model F false negatives on Neuralchemy validation.",
+        "Behaviour rules provide interpretable security signals but do not cover every malicious prompt.",
+        "ROT13 plausibility gating recovered 39 of 40 genuine ROT13 development cases.",
+        "The Suspicious threshold was calibrated on development validation data and requires evaluation on fresh data."
+    ],
+    "status": "Frozen development framework before final evaluation",
+    "frozen_at": "2026-07-22T21:22:29.914864"
+}

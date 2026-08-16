@@ -1,0 +1,10 @@
+{
+    "dataset": "context_aware_bipia_balanced_evaluation.csv",
+    "status": "Do not use for modelling or final evaluation",
+    "reasons": [
+        "The heuristic code controls included narrative and role-playing prompts rather than genuine code.",
+        "Benign and malicious examples had strongly different length distributions.",
+        "A detector could learn source and length shortcuts."
+    ],
+    "replacement_dataset": "context_aware_bipia_matched_evaluation.csv"
+}

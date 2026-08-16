@@ -1,0 +1,2 @@
+evaluation,TN,FP,FN,TP,accuracy,precision,recall,f1,false_positive_rate
+Frozen context-aware detector - official BIPIA test,189,11,80,120,0.7725,0.916030534351145,0.6,0.7250755287009063,0.055

@@ -1,0 +1,12 @@
+{
+    "version": "v2_rebuilt_no_core_cross_split_leakage",
+    "previous_draft": "v2_semantic_intent_draft_leaky.csv",
+    "reason_for_rebuild": "The first synthetic design reused all 80 core actions across train, development and challenge under different framing prefixes.",
+    "total_prompts": 480,
+    "scenario_groups": 60,
+    "unique_core_actions": 120,
+    "train_development_core_overlap": 0,
+    "train_challenge_core_overlap": 0,
+    "development_challenge_core_overlap": 0,
+    "training_allowed": true
+}

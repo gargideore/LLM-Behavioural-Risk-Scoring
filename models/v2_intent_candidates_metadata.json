@@ -1,0 +1,15 @@
+{
+    "status": "Frozen before internal V2 challenge evaluation",
+    "candidate_a": {
+        "type": "Word TF-IDF + Logistic Regression",
+        "development_accuracy": 0.9875,
+        "development_recall": 1.0
+    },
+    "candidate_b": {
+        "type": "Sentence embeddings + Logistic Regression",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "development_accuracy": 0.9625,
+        "development_recall": 0.925
+    },
+    "challenge_inspected": false
+}
